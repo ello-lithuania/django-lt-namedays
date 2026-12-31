@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "django-lt-namedays"
+version = "1.0.0"
+description = "Template tags and helpers for Lithuanian name days (vardadieniai), offline, all 366 days"
+readme = "README.md"
+license = "MIT AND CC-BY-SA-4.0"
+authors = [{ name = "dovanasuvardu.lt" }]
+requires-python = ">=3.10"
+dependencies = ["django>=4.2"]
+classifiers = [
+    "Framework :: Django",
+    "Framework :: Django :: 4.2",
+    "Framework :: Django :: 5.2",
+    "Framework :: Django :: 6.0",
+    "Framework :: Django :: 6.1",
+    "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Documentation = "https://dovanasuvardu.lt/django-lt-namedays/"
+Source = "https://github.com/ello-lithuania/django-lt-namedays"
+
+[tool.setuptools]
+packages = ["django_lt_namedays", "django_lt_namedays.templatetags"]
+
+[tool.setuptools.package-data]
+django_lt_namedays = ["namedays.txt"]
